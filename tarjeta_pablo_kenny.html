@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pablo Kenny — Asesor Financiero</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #F0EDE6;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'DM Sans', sans-serif;
+      padding: 2rem;
+    }
+    .card {
+      width: 390px;
+      background: #FFFFFF;
+      border-radius: 18px;
+      border: 0.5px solid #D3D1C7;
+      overflow: hidden;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    }
+    .card-header {
+      background: #F5F3EE;
+      padding: 2rem 2rem 1.6rem;
+      border-bottom: 0.5px solid #D3D1C7;
+    }
+    .card-header .subtitle {
+      font-size: 10px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: #7A7060;
+      font-weight: 500;
+      margin-bottom: 5px;
+    }
+    .card-header h1 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: #2C2A24;
+      letter-spacing: -0.5px;
+      line-height: 1.1;
+      margin-bottom: 1.4rem;
+    }
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-bottom: 1.2rem;
+    }
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 13px;
+      color: #5A5448;
+      font-weight: 300;
+      text-decoration: none;
+    }
+    .contact-item svg, .contact-item .icon {
+      flex-shrink: 0;
+      width: 16px;
+      height: 16px;
+      color: #7A7060;
+    }
+    .actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: #fff;
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.2px;
+      font-family: 'DM Sans', sans-serif;
+      cursor: pointer;
+      transition: opacity 0.15s;
+    }
+    .btn:hover { opacity: 0.8; }
+    .btn-wa { border: 0.5px solid #25D366; color: #1a8a45; }
+    .btn-li { border: 0.5px solid #0A66C2; color: #0A66C2; }
+    .card-footer {
+      padding: 1.5rem 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      background: #FFFFFF;
+    }
+    .qr-label {
+      font-size: 9px;
+      color: #B4B2A9;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+    #qr-wrap {
+      background: #fff;
+      border-radius: 10px;
+      padding: 10px;
+      border: 0.5px solid #D3D1C7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .btn-download {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 8px 18px;
+      border-radius: 8px;
+      border: 0.5px solid #B4B2A9;
+      background: #F5F3EE;
+      color: #2C2A24;
+      cursor: pointer;
+      letter-spacing: 0.5px;
+      transition: opacity 0.15s;
+    }
+    .btn-download:hover { opacity: 0.8; }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <div class="card-header">
+    <p class="subtitle">Asesor Financiero · Idóneo CNV</p>
+    <h1>Pablo Kenny</h1>
+
+    <div class="contact-list">
+      <span class="contact-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#7A7060" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        2954-376618
+      </span>
+      <a class="contact-item" href="mailto:pablokenny7@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#7A7060" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        pablokenny7@gmail.com
+      </a>
+      <a class="contact-item" href="https://www.linkedin.com/in/pablokenny/" target="_blank">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#7A7060" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        linkedin.com/in/pablokenny
+      </a>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-wa" href="https://wa.me/5492954376618" target="_blank">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.103 1.523 5.827L.057 23.428a.75.75 0 00.921.921l5.601-1.466A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.725 9.725 0 01-4.964-1.36l-.355-.212-3.679.964.983-3.595-.232-.371A9.725 9.725 0 012.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/></svg>
+        WhatsApp
+      </a>
+      <a class="btn btn-li" href="https://www.linkedin.com/in/pablokenny/" target="_blank">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#0A66C2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn
+      </a>
+    </div>
+  </div>
+
+  <div class="card-footer">
+    <p class="qr-label">Escaneá para agregar contacto</p>
+    <div id="qr-wrap"></div>
+    <button class="btn-download" onclick="downloadVCard()">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#2C2A24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      Descargar contacto
+    </button>
+  </div>
+</div>
+
+<script>
+  function buildVCard() {
+    return [
+      "BEGIN:VCARD",
+      "VERSION:3.0",
+      "FN:Pablo Kenny",
+      "N:Kenny;Pablo;;;",
+      "TITLE;CHARSET=UTF-8:Asesor Financiero - Id\u00f3neo CNV",
+      "TEL;TYPE=CELL:+5492954376618",
+      "EMAIL:pablokenny7@gmail.com",
+      "URL:https://www.linkedin.com/in/pablokenny/",
+      "END:VCARD"
+    ].join("\r\n");
+  }
+
+  const vcard = buildVCard();
+
+  function downloadVCard() {
+    const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "pablo_kenny.vcf";
+    a.click();
+  }
+
+  window.addEventListener('load', function() {
+    try {
+      const qr = qrcode(0, 'M');
+      qr.addData(vcard, 'Byte');
+      qr.make();
+      const mods = qr.getModuleCount();
+      const cell = Math.floor(160 / mods);
+      const dim = cell * mods;
+      const canvas = document.createElement("canvas");
+      canvas.width = dim;
+      canvas.height = dim;
+      const ctx = canvas.getContext("2d");
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, dim, dim);
+      ctx.fillStyle = "#2C2A24";
+      for (let r = 0; r < mods; r++)
+        for (let c = 0; c < mods; c++)
+          if (qr.isDark(r, c)) ctx.fillRect(c * cell, r * cell, cell, cell);
+      document.getElementById("qr-wrap").appendChild(canvas);
+    } catch(e) {
+      document.getElementById("qr-wrap").innerHTML = '<p style="font-size:12px;color:#B4B2A9;padding:1rem">Error al generar QR</p>';
+    }
+  });
+</script>
+
+</body>
+</html>
